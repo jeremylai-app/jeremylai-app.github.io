@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1B33" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Privacy policy for ClaimPocket: APPR Claims, the iOS claims utility: what stays on your device, and what Google AdMob and RevenueCat receive.">
+<title>ClaimPocket: APPR Claims Privacy Policy</title>
+<link rel="icon" href="data:,">
+<!--
+  ClaimPocket privacy page, drafted by ClaimPocket PM on Dec 20, 2026.
+  Repo: jeremylai-app/jeremylai-app.github.io, path claimpocket/privacy/index.html.
+  Layout follows the Word Dungeon privacy page (Design's T25 template), recoloured with the
+  ClaimPocket design tokens (design/tokens.js). Fully static: inline CSS only, no JavaScript,
+  system fonts only, no external requests of any kind.
+  Data-use copy follows docs/monetization.md ("App Privacy and Privacy Policy alignment", Spec v2)
+  in jeremylai-app/claimpocket. Monetization verifies it before merge.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #F7F8FA;
+    --text: #0B1B33;
+    --muted: #3D5168;
+    --link: #B45309;
+    --rule: #D8DEE6;
+    --box: #EEF1F5;
+    --focus: #0B1B33;
+    --accent: #E59400;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0B1B33;
+      --text: #F3F6FA;
+      --muted: #A8B8CA;
+      --link: #F5A623;
+      --rule: #2A4368;
+      --box: #13243F;
+      --focus: #F5A623;
+      --accent: #F5A623;
+    }
+  }
+  @media (prefers-contrast: more) {
+    :root { --muted: var(--text); }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+  .wrap { max-width: 68ch; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  @media (max-width: 400px) { .wrap { padding: 2rem 1rem 3rem; } }
+  .skip {
+    position: absolute; left: 0.5rem; top: -100em;
+    padding: 0.75rem 1rem; background: var(--text); color: var(--bg);
+    font-weight: 700; border-radius: 0.5rem; z-index: 10;
+  }
+  .skip:focus { top: 0.5rem; }
+  a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; text-decoration-thickness: 0.08em; }
+  a:hover { text-decoration-thickness: 0.15em; }
+  a:focus-visible, .skip:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+  .site { margin: 0 0 2rem; font-size: 0.9375rem; }
+  .site a { display: inline-block; padding: 0.6rem 0; }
+  h1, h2, h3 { line-height: 1.25; margin: 0; }
+  h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.01em; }
+  h1::before { content: ""; display: block; width: 3rem; height: 0.375rem; border-radius: 0.2rem; background: var(--accent); margin-bottom: 1rem; }
+  h2 { font-size: 1.375rem; font-weight: 750; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+  h3 { font-size: 1.125rem; font-weight: 700; margin-top: 1.75rem; }
+  p, ul { margin: 0.75rem 0 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.4rem 0; }
+  .meta { color: var(--muted); margin-top: 0.75rem; }
+  .meta p { margin: 0.15rem 0 0; }
+  nav { margin-top: 2rem; }
+  nav h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; margin: 0; padding: 0; border: 0; color: var(--muted); }
+  nav ol { margin: 0.5rem 0 0; padding-left: 1.5rem; }
+  nav li { margin: 0; }
+  nav a { display: inline-block; padding: 0.35rem 0; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9375rem; }
+  footer p { margin: 0.5rem 0 0; }
+  @media print {
+    :root { --bg: #fff; --text: #000; --muted: #333; --link: #000; }
+    .skip, nav { display: none; }
+  }
+</style></head>
+<body>
+<a class="skip" href="#content">Skip to the policy</a>
+<div class="wrap">
+<header>
+  <p class="site"><a href="/">Jeremy Apps: Privacy Policies</a></p>
+  <h1>ClaimPocket: APPR Claims Privacy Policy</h1>
+  <div class="meta">
+    <p>Effective: <time datetime="2026-12-20">December 20, 2026</time></p>
+    <p>Last updated: <time datetime="2026-12-20">December 20, 2026</time></p>
+  </div>
+</header>
+
+<nav aria-labelledby="toc-title">
+  <h2 id="toc-title">On this page</h2>
+  <ol>
+    <li><a href="#who-we-are">Who we are</a></li>
+    <li><a href="#on-device">What stays on your device</a></li>
+    <li><a href="#permissions">Notifications, camera and photos</a></li>
+    <li><a href="#third-parties">Third-party services</a>
+      <ol>
+        <li><a href="#purchases">Purchases (Apple and RevenueCat)</a></li>
+        <li><a href="#ads">Ads (Google AdMob)</a></li>
+      </ol>
+    </li>
+    <li><a href="#dont-do">What we don't do</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#choices">Your choices</a></li>
+    <li><a href="#changes">Changes</a></li>
+    <li><a href="#contact">Contact and support</a></li>
+  </ol>
+</nav>
+
+<main id="content" tabindex="-1">
+
+<section aria-labelledby="who-we-are">
+  <h2 id="who-we-are">Who we are</h2>
+  <p>ClaimPocket: APPR Claims (&ldquo;ClaimPocket&rdquo;) is made by Jeremy, who is responsible for this policy. In this policy, &ldquo;we&rdquo; means Jeremy.</p>
+  <h3 id="short-version">The short version</h3>
+  <p>ClaimPocket is an offline-first utility app that helps Canadian air passengers understand and pursue compensation under the Air Passenger Protection Regulations (APPR). It has no backend server and no user accounts. Your flight details, claim records, evidence photos and generated letters stay on your device, and we, the developer, never receive them. Two outside services are built in: Apple and RevenueCat handle the optional one-time Pro purchase, and Google AdMob shows banner ads on the free tier only. This page explains what each one receives.</p>
+</section>
+
+<section aria-labelledby="on-device">
+  <h2 id="on-device">What stays on your device</h2>
+  <p>Your claim data stays on your device. That includes:</p>
+  <ul>
+    <li>Flight details you enter, such as the airline, flight number, route, booking reference and arrival times.</li>
+    <li>Claim records, such as the disruption, the airline's stated cause, the compensation amount, claim status, dates and your notes.</li>
+    <li>Evidence photos you attach, such as boarding passes, denial emails and receipts.</li>
+    <li>Letters and documents ClaimPocket generates, such as the initial claim letter, the reconsideration letter and the CTA complaint pack.</li>
+    <li>Deadline reminders and your app settings.</li>
+  </ul>
+  <p>All of this is stored only on your iPhone or iPad. It is not sent to us or to anyone else, and the app works without an internet connection. You can export your local data as JSON, or delete it, at any time from ClaimPocket's Settings. Deleting the app also deletes everything it saved.</p>
+  <p>When you choose to share, email or print a letter, PDF or data export, it goes only where you send it, through the iOS share sheet, Mail or print options.</p>
+</section>
+
+<section aria-labelledby="permissions">
+  <h2 id="permissions">Notifications, camera and photos</h2>
+  <h3>Deadline reminders (local notifications)</h3>
+  <p>If you allow notifications, ClaimPocket schedules reminders for claim deadlines, such as filing and airline response deadlines. These are local notifications that your iPhone schedules itself. There is no push notification server, and reminder details never leave your device. Notifications are optional, and you can turn them off at any time in iOS <strong>Settings &gt; Notifications &gt; ClaimPocket</strong>.</p>
+  <h3>Camera and photo library</h3>
+  <p>If you choose to add evidence, ClaimPocket can use the camera or your photo library solely to attach boarding passes, denial emails or receipts to your on-device evidence vault. Photos you attach are copied into the app's own storage on your device and are not uploaded anywhere. Both permissions are optional.</p>
+</section>
+
+<section aria-labelledby="third-parties">
+  <h2 id="third-parties">Third-party services</h2>
+
+  <h3 id="purchases">Purchases (Apple and RevenueCat)</h3>
+  <p>ClaimPocket Pro is an optional one-time purchase (<code>claimpocket_pro_lifetime</code>), sold through the App Store. There is no subscription. Apple processes the payment, and we never see your card details, name or Apple ID.</p>
+  <p>We use RevenueCat (the <code>react-native-purchases</code> software library) to confirm your purchase and unlock Pro. RevenueCat receives your purchase history (which product you bought and when) with an anonymous App User ID created on your device. That ID isn't tied to your name, email or any account, because ClaimPocket has no accounts. In Apple's App Privacy terms, this is <strong>Purchase History</strong> and <strong>User ID</strong> (the anonymous RevenueCat App User ID / Device ID), used for <strong>App Functionality</strong> and <strong>not linked to you</strong>. RevenueCat handles this data under <a href="https://www.revenuecat.com/privacy" rel="noreferrer">RevenueCat's privacy policy</a>.</p>
+  <p>Restore Purchases uses your Apple ID's purchase record to bring Pro back, for example on a new device.</p>
+
+  <h3 id="ads">Ads (Google AdMob)</h3>
+  <p>On the free tier, ClaimPocket shows banner ads from Google AdMob (the <code>react-native-google-mobile-ads</code> software library). There are no interstitial, pop-up or video ads, and banners never appear on letter or denial-decoder screens. ClaimPocket Pro is ad-free.</p>
+  <p>ClaimPocket requests non-personalized ads only. It does not show an App Tracking Transparency (ATT) prompt in version 1, because ads are not used to track you across other companies' apps and websites. Where required, for example in the EEA, the UK and Switzerland, Google's User Messaging Platform (UMP) consent form asks for your choice before any ads load.</p>
+  <p>To show and measure these ads, Google's ad software may collect the following data types for <strong>Third-Party Advertising</strong>, <strong>not used for tracking</strong>:</p>
+  <ul>
+    <li><strong>Device ID</strong></li>
+    <li><strong>Advertising Data</strong></li>
+    <li><strong>Coarse Location</strong> (an estimate of your general area; ClaimPocket never requests your precise location)</li>
+    <li><strong>Product Interaction</strong></li>
+    <li><strong>Other Diagnostic Data</strong></li>
+  </ul>
+  <p>Google handles this data under <a href="https://policies.google.com/privacy" rel="noreferrer">Google's Privacy Policy</a>, its <a href="https://support.google.com/admob/answer/6128543" rel="noreferrer">AdMob policies</a>, and its page on <a href="https://policies.google.com/technologies/partner-sites" rel="noreferrer">how Google uses data from apps that use its services</a>.</p>
+</section>
+
+<section aria-labelledby="dont-do">
+  <h2 id="dont-do">What we don't do</h2>
+  <p>We don't sell your data. We have no account system, no backend server and no analytics of our own. We don't receive your flight details, claim records, evidence photos or generated letters. ClaimPocket is a utility app, so it does not use Apple Game Center.</p>
+</section>
+
+<section aria-labelledby="children">
+  <h2 id="children">Children</h2>
+  <p>ClaimPocket isn't directed at children under 13, and we don't knowingly collect personal information from them.</p>
+</section>
+
+<section aria-labelledby="choices">
+  <h2 id="choices">Your choices</h2>
+  <ul>
+    <li><strong>Notifications:</strong> allow or decline deadline reminders, and change this at any time in iOS <strong>Settings &gt; Notifications &gt; ClaimPocket</strong>.</li>
+    <li><strong>Camera and photos:</strong> allow or decline access, and change this at any time in iOS <strong>Settings &gt; Privacy &amp; Security</strong>.</li>
+    <li><strong>Ad consent (EEA, UK and Switzerland):</strong> choose in Google's consent form before ads load.</li>
+    <li><strong>Ads:</strong> unlock ClaimPocket Pro to remove banner ads.</li>
+    <li><strong>Purchases:</strong> use Restore Purchases to bring Pro back on a new device.</li>
+    <li><strong>Your claim data:</strong> export it or delete it from ClaimPocket's Settings. Deleting ClaimPocket also deletes everything it saved on your device.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="changes">
+  <h2 id="changes">Changes</h2>
+  <p>If this policy changes, we'll update this page and its effective date.</p>
+</section>
+
+<section aria-labelledby="contact">
+  <h2 id="contact">Contact and support</h2>
+  <p>Questions about privacy: <a href="mailto:jeremylaiytapp@gmail.com">jeremylaiytapp@gmail.com</a></p>
+  <p>Support: <a href="https://jeremylaiyt.github.io/" rel="noreferrer">https://jeremylaiyt.github.io/</a></p>
+</section>
+
+</main>
+
+<footer>
+  <!-- From the site index (jeremylai-app.github.io/index.html), verbatim -->
+  <p>This site contains only static pages. It uses no cookies, analytics or tracking scripts.</p>
+  <p><a href="/">All privacy policies from Jeremy Apps</a></p>
+</footer>
+</div>
+</body>
+</html>
