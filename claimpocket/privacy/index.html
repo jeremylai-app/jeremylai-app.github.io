@@ -6,43 +6,43 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B1B33" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="index, follow">
 <meta name="description" content="Privacy policy for ClaimPocket: APPR Claims, the iOS claims utility: what stays on your device, and what Google AdMob and RevenueCat receive.">
 <title>ClaimPocket: APPR Claims Privacy Policy</title>
 <link rel="icon" href="data:,">
 <!--
-  ClaimPocket privacy page, drafted by ClaimPocket PM on Dec 20, 2026.
+  ClaimPocket privacy page, updated to Spec v4 by ClaimPocket PM on Dec 23, 2026.
   Repo: jeremylai-app/jeremylai-app.github.io, path claimpocket/privacy/index.html.
   Layout follows the Word Dungeon privacy page (Design's T25 template), recoloured with the
-  ClaimPocket design tokens (design/tokens.js). Fully static: inline CSS only, no JavaScript,
+  ClaimPocket Spec v4 design tokens (src/theme/tokens.js). Fully static: inline CSS only, no JavaScript,
   system fonts only, no external requests of any kind.
-  Data-use copy follows docs/monetization.md ("App Privacy and Privacy Policy alignment", Spec v2)
+  Data-use copy follows docs/monetization.md ("App Privacy and Privacy Policy alignment", Spec v4)
   in jeremylai-app/claimpocket. Monetization verifies it before merge.
 -->
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #F7F8FA;
-    --text: #0B1B33;
-    --muted: #3D5168;
-    --link: #B45309;
-    --rule: #D8DEE6;
-    --box: #EEF1F5;
-    --focus: #0B1B33;
-    --accent: #E59400;
+    --bg: #F2F2F7;
+    --text: #000000;
+    --muted: #5B5B60;
+    --link: #0A3D62;
+    --rule: #C6C6C8;
+    --box: #FFFFFF;
+    --focus: #0A3D62;
+    --accent: #0A3D62;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0B1B33;
-      --text: #F3F6FA;
-      --muted: #A8B8CA;
-      --link: #F5A623;
-      --rule: #2A4368;
-      --box: #13243F;
-      --focus: #F5A623;
-      --accent: #F5A623;
+      --bg: #000000;
+      --text: #FFFFFF;
+      --muted: #AEAEB2;
+      --link: #6CB4EE;
+      --rule: #38383A;
+      --box: #1C1C1E;
+      --focus: #6CB4EE;
+      --accent: #6CB4EE;
     }
   }
   @media (prefers-contrast: more) {
@@ -102,7 +102,7 @@
   <h1>ClaimPocket: APPR Claims Privacy Policy</h1>
   <div class="meta">
     <p>Effective: <time datetime="2026-12-20">December 20, 2026</time></p>
-    <p>Last updated: <time datetime="2026-12-20">December 20, 2026</time></p>
+    <p>Last updated: <time datetime="2026-12-23">December 23, 2026</time></p>
   </div>
 </header>
 
@@ -132,7 +132,7 @@
   <h2 id="who-we-are">Who we are</h2>
   <p>ClaimPocket: APPR Claims (&ldquo;ClaimPocket&rdquo;) is made by Jeremy, who is responsible for this policy. In this policy, &ldquo;we&rdquo; means Jeremy.</p>
   <h3 id="short-version">The short version</h3>
-  <p>ClaimPocket is an offline-first utility app that helps Canadian air passengers understand and pursue compensation under the Air Passenger Protection Regulations (APPR). It has no backend server and no user accounts. Your flight details, claim records, evidence photos and generated letters stay on your device, and we, the developer, never receive them. Two outside services are built in: Apple and RevenueCat handle the optional one-time Pro purchase, and Google AdMob shows banner ads on the free tier only. This page explains what each one receives.</p>
+  <p>ClaimPocket is an offline-first utility app that helps Canadian air passengers understand and pursue compensation under the Air Passenger Protection Regulations (APPR). It has no backend server and no user accounts. Your flight details, claim records, evidence photos and generated letters stay on your device, and we, the developer, never receive them. Two outside services are built in: Apple and RevenueCat handle an optional consumable &ldquo;Buy me a coffee&rdquo; tip jar, and Google AdMob shows non-personalized banner and frequency-capped interstitial ads. All app features are free. This page explains what each service receives.</p>
 </section>
 
 <section aria-labelledby="on-device">
@@ -161,12 +161,11 @@
   <h2 id="third-parties">Third-party services</h2>
 
   <h3 id="purchases">Purchases (Apple and RevenueCat)</h3>
-  <p>ClaimPocket Pro is an optional one-time purchase (<code>claimpocket_pro_lifetime</code>), sold through the App Store. There is no subscription. Apple processes the payment, and we never see your card details, name or Apple ID.</p>
-  <p>We use RevenueCat (the <code>react-native-purchases</code> software library) to confirm your purchase and unlock Pro. RevenueCat receives your purchase history (which product you bought and when) with an anonymous App User ID created on your device. That ID isn't tied to your name, email or any account, because ClaimPocket has no accounts. In Apple's App Privacy terms, this is <strong>Purchase History</strong> and <strong>User ID</strong> (the anonymous RevenueCat App User ID / Device ID), used for <strong>App Functionality</strong> and <strong>not linked to you</strong>. RevenueCat handles this data under <a href="https://www.revenuecat.com/privacy" rel="noreferrer">RevenueCat's privacy policy</a>.</p>
-  <p>Restore Purchases uses your Apple ID's purchase record to bring Pro back, for example on a new device.</p>
+  <p>All ClaimPocket features are free. The app offers an optional consumable tip jar (&ldquo;Buy me a coffee&rdquo;) through the App Store (<code>claimpocket_tip_small</code>, <code>claimpocket_tip_medium</code> and <code>claimpocket_tip_large</code>). There is no subscription and no Pro tier. Tips are voluntary thank-you gifts, do not unlock extra features or remove ads, and cannot be restored if you reinstall the app or switch devices because ClaimPocket uses anonymous IDs and has no accounts. Apple processes the payment, and we never see your card details, name or Apple ID.</p>
+  <p>We use RevenueCat (the <code>react-native-purchases</code> software library) to load tip options and confirm a tip transaction. RevenueCat receives your purchase history (which tip you bought and when) with an anonymous App User ID created on your device. That ID isn't tied to your name, email or any account, because ClaimPocket has no accounts. In Apple's App Privacy terms, this is <strong>Purchase History</strong> and <strong>User ID</strong> (the anonymous RevenueCat App User ID / Device ID), used for <strong>App Functionality</strong> and <strong>not linked to you</strong>. RevenueCat handles this data under <a href="https://www.revenuecat.com/privacy" rel="noreferrer">RevenueCat's privacy policy</a>.</p>
 
   <h3 id="ads">Ads (Google AdMob)</h3>
-  <p>On the free tier, ClaimPocket shows banner ads from Google AdMob (the <code>react-native-google-mobile-ads</code> software library). There are no interstitial, pop-up or video ads, and banners never appear on letter or denial-reason explainer screens. ClaimPocket Pro is ad-free.</p>
+  <p>ClaimPocket shows non-personalized banner ads from Google AdMob (the <code>react-native-google-mobile-ads</code> software library) below the tab bar on the My Claims, Check and Settings tabs. Banners do not appear on the new-claim form, the Check result screen, or Claim Detail, letter, CTA complaint organizer or denial-reason explainer screens. ClaimPocket also shows frequency-capped, non-personalized interstitial ads after completed flows (saving a claim, sharing a letter or exporting a PDF), never on app launch or mid-form.</p>
   <p>ClaimPocket requests non-personalized ads only. It does not show an App Tracking Transparency (ATT) prompt in version 1, because ads are not used to track you across other companies' apps and websites. Where required, for example in the EEA, the UK and Switzerland, Google's User Messaging Platform (UMP) consent form asks for your choice before any ads load.</p>
   <p>To show and measure these ads, Google's ad software may collect the following data types for <strong>Third-Party Advertising</strong>, <strong>not used for tracking</strong>:</p>
   <ul>
@@ -195,8 +194,6 @@
     <li><strong>Notifications:</strong> allow or decline deadline reminders, and change this at any time in iOS <strong>Settings &gt; Notifications &gt; ClaimPocket</strong>.</li>
     <li><strong>Camera and photos:</strong> allow or decline access, and change this at any time in iOS <strong>Settings &gt; Privacy &amp; Security</strong>.</li>
     <li><strong>Ad consent (EEA, UK and Switzerland):</strong> choose in Google's consent form before ads load.</li>
-    <li><strong>Ads:</strong> unlock ClaimPocket Pro to remove banner ads.</li>
-    <li><strong>Purchases:</strong> use Restore Purchases to bring Pro back on a new device.</li>
     <li><strong>Your claim data:</strong> export it or delete it from ClaimPocket's Settings. Deleting ClaimPocket also deletes everything it saved on your device.</li>
   </ul>
 </section>
